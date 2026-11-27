@@ -38,10 +38,10 @@ DEBUG_IMAGE = True          # True = print row-by-row status and save "rect-fil-
 CONN_LONG_MM = 16.03
 CONN_SHORT_MM = 7.62
 ANGLE_TOL_DEG = 3.0
-POS_TOL_MM = 3.0
-EDGE_MARGIN_MM = 1.0
+POS_TOL_MM = 2.0
+EDGE_MARGIN_MM = 0.3
 MIN_INSIDE_FRACTION = 1.0    # share of a connector rectangle that must lie inside its strip
-FRACTION_EPS = 1e-3          # float tolerance so that exactly 100 % is not missed by rounding noise
+FRACTION_EPS = 1e-6          # float tolerance so that exactly 100 % is not missed by rounding noise
 
 # Tray layout from the DXF
 ROW_U_MIN_MM, ROW_U_MAX_MM = -81.84, 81.83
