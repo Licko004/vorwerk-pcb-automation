@@ -109,7 +109,11 @@ gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 ret, thresh = cv2.threshold(gray, 0, 255, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU)
 cv2.imwrite("threshold-otsu-connector.png", thresh)
 
-kernel = np.ones((5,5),np.uint8) # square kernel for morphology operations
+kernel = np.ones((5,5),np.uint8) #
+    u = n if s_plus > s_minus else -n          # points from the connector toward the PCB
+    heading_deg = math.degrees(math.atan2(u[1], u[0]))
+    print(f"  PCB lies toward heading {heading_deg:.1f} deg (image coords, +x right, +y down)")
+ square kernel for morphology operations
 # erosion = cv2.erode(thresh,kernel,iterations = 1) # thins out the contours
 opening = cv2.morphologyEx(thresh, cv2.MORPH_OPEN, kernel)
 closing = cv2.morphologyEx(thresh, cv2.MORPH_CLOSE, kernel)
@@ -183,6 +187,10 @@ for k, c in enumerate(part_cnts, start=1):
     print(f"\nPart {k}: centre=({cx:.0f},{cy:.0f})  green(+)={s_plus:.2f}  green(-)={s_minus:.2f}")
 
     best = max(s_plus, s_minus)
+    u = n if s_plus > s_minus else -n          # points from the connector toward the PCB
+    heading_deg = math.degrees(math.atan2(u[1], u[0]))
+    print(f"  PCB lies toward heading {heading_deg:.1f} deg (image coords, +x right, +y down)")
+
     if best < MIN_GREEN or abs(s_plus - s_minus) < MIN_DIFF:
         print("  side is ambiguous, no line drawn, part NOT added to the results "
               "(check the patches and GREEN_LO/GREEN_HI)")

@@ -21,7 +21,7 @@ IMG_W, IMG_H = 3280, 2464
 
 # Size filter on the bounding box (w * h, in pixels at 3280x2464)
 MIN_AREA = 3000
-MAX_AREA = 6000
+MAX_AREA = 8000
 
 Z = 450                      # camera -> pick plane distance in mm (must match the setup!)
 LINE_LENGTH_MM = 17

@@ -190,6 +190,10 @@ for i, c in enumerate(cnts):
 
     depth = tree_depth_below(i, tray_idx, hier) if tray_idx is not None else None
     if depth is None:
+    u = n if s_plus > s_minus else -n          # points from the connector toward the PCB
+    heading_deg = math.degrees(math.atan2(u[1], u[0]))
+    print(f"  PCB lies toward heading {heading_deg:.1f} deg (image coords, +x right, +y down)")
+
         print(f"  -> rejected: not inside the tray (centre {x + w // 2},{y + h // 2})")
         continue
     print(f"  -> inside the tray, tree depth {depth}")
@@ -212,6 +216,10 @@ pixel_length = LINE_LENGTH_MM * PX_PER_MM
 
 ROW_TOL_MM = 3.0                       # two centres count as the same row if their y differs by less than this
 row_tol = ROW_TOL_MM * PX_PER_MM       # same tolerance in pixels
+
+    u = n if s_plus > s_minus else -n          # points from the connector toward the PCB
+    heading_deg = math.degrees(math.atan2(u[1], u[0]))
+    print(f"  PCB lies toward heading {heading_deg:.1f} deg (image coords, +x right, +y down)")
 
 parts = []
 for k, c in enumerate(part_cnts, start=1):
@@ -279,5 +287,9 @@ for k, c in enumerate(part_cnts, start=1):
     y2 = int(cy_part + pixel_length * u[1])
     cv2.line(contour_filtered, (cx_int, cy_int), (x2, y2), color=(0, 255, 0), thickness=3)
 
+
+    u = n if s_plus > s_minus else -n          # points from the connector toward the PCB
+    heading_deg = math.degrees(math.atan2(u[1], u[0]))
+    print(f"  PCB lies toward heading {heading_deg:.1f} deg (image coords, +x right, +y down)")
 
 cv2.imwrite("rect-fil-contours.png", contour_filtered)
