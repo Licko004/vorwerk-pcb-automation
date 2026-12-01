@@ -3,4 +3,5 @@ rpi-repo-token.txt
 =======
 *.jpg
 *.png
+!V1_offset_measurements1.png
 rpi-repo-token.txt
