@@ -4,6 +4,10 @@ SEPARATOR_CALIBRATION_INSERT:
 Height insert: 7.5-0.1mm = 7.4mm
 Height spike: 5mm
 x and y offsets are 0.1mm off actual width and height!
+PCB height: 1.06mm
+
+Total offset to actual PCB:
+height at calibration-height spike-height insert+PCB height = height at calibration - 11.34mm
 
 *******************************************************
 
