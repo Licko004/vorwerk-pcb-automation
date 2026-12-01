@@ -1,0 +1,9 @@
+*******************************************************
+SEPARATOR_CALIBRATION_INSERT:
+
+Height insert: 7.5-0.1mm = 7.4mm
+Height spike: 5mm
+x and y offsets are 0.1mm off actual width and height!
+
+*******************************************************
+
