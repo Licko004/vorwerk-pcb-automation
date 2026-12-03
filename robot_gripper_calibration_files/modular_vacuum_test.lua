@@ -7,11 +7,11 @@ SetToolDO(0, 1, 0, 1)
 WaitMs(300)
 SetToolDO(0, 0, 0, 1)
 
-WaitMs(10000)
+-- WaitMs(10000)
 
-SetToolDO(0, 1, 0, 1)
-WaitMs(300)
-SetToolDO(0, 0, 0, 1)
+-- SetToolDO(0, 1, 0, 1)
+-- WaitMs(300)
+-- SetToolDO(0, 0, 0, 1)
 
 -- Tool DI aquisition test
 -- function lim_sw_state(io_num)
