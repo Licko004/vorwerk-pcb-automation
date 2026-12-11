@@ -2,7 +2,7 @@
 
 SetToolDO(0, 1, 0, 1)
 
-WaitMs(10000)
+WaitMs(1000)
 
 SetToolDO(0, 0, 0, 1)
 
