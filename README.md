@@ -1,0 +1,1 @@
+infeed robot vacuum pump: https://www.schmalz.com/en-si/products/automation-743270/vacuum-generators-307617/electric-vacuum-generators-738973/electric-vacuum-generators-end-of-arm-739374/vacuum-generators-ecbpmi-308305/10.03.01.00556
